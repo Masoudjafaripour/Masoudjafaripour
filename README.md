@@ -16,6 +16,6 @@ At **EA**, I develop **small, efficient language models** for real-time decision
 ### 🛠️ My Skills
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,cpp,cs,unity,unreal,ros,docker,git,github,linux,bash,vscode,latex,matlab&perline=10" />
+    <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,cpp,cs,rust,unity,unreal,ros,docker,git,github,linux,bash,vscode,latex,matlab&perline=10" />
   </a>
 </p>
